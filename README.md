@@ -20,4 +20,4 @@ The live site is served from the repository root on the `main` branch. Update th
 
 ## Content notes
 
-Project 
+Project descriptions summarize professional work at a high level and omit customer names, internal message volumes, and confidential implementation details. Skills are based on the supplied résumé; learning-only technologies are not listed as professional experience.

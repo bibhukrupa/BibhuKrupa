@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://bibhukrupa.github.io/Bi
+Sitemap: https://bibhukrupa.github.io/BibhuKrupa/sitemap.xml
