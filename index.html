@@ -100,6 +100,8 @@
     .exp-title { margin: 0; font-size: 17px; font-weight: 760; letter-spacing: -.025em; }
     .exp-company { margin: 3px 0 9px; color: var(--blue-soft); font-size: 13px; font-weight: 670; }
     .exp-description { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+    .exp-list { margin: 0; padding-left: 18px; color: var(--muted); font-size: 13px; line-height: 1.8; }
+    .exp-list li + li { margin-top: 4px; }
     .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
     .project { min-height: 100%; padding: clamp(22px, 3vw, 28px); transition: transform .18s ease, border-color .18s ease; }
     .project:hover { transform: translateY(-3px); border-color: rgba(138,186,255,.4); }
@@ -110,7 +112,8 @@
     .project strong { color: var(--text); font-weight: 710; }
     .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
     .tag { padding: 4px 8px; border: 1px solid rgba(138,186,255,.18); border-radius: 7px; background: rgba(45,132,255,.08); color: #c5dcfb; font-size: 10px; font-weight: 650; }
-    .workflow { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 12px; margin-top: 20px; padding: 15px; border: 1px solid var(--line); border-radius: 13px; background: rgba(3,10,20,.35); }
+    .tag-secondary { border-color: var(--line); background: rgba(255,255,255,.025); color: var(--quiet); }
+    .workflow { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: 12px; margin-top: 20px; padding: 15px; border: 1px solid var(--line); border-radius: 13px; background: rgba(3,10,20,.35); }
     .flow-step { min-height: 66px; display: grid; place-content: center; gap: 3px; padding: 9px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel-soft); text-align: center; }
     .flow-step b { font-size: 11px; }
     .flow-step span { color: var(--quiet); font-size: 9px; }
@@ -148,6 +151,8 @@
       .hero { min-height: initial; grid-template-columns: minmax(0,1fr) minmax(260px,.78fr); gap: 35px; padding-block: 63px 55px; }
       .portrait-caption { right: -12px; }
       .skills-layout { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .workflow { grid-template-columns: 1fr; gap: 6px; }
+      .flow-arrow { transform: rotate(90deg); line-height: 1; }
     }
     @media (max-width: 680px) {
       .shell { width: min(100% - 32px, 1160px); }
@@ -210,9 +215,9 @@
     <section class="hero" id="top" aria-labelledby="hero-name">
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> SDE-2 at Ginesys · ERP Tech</p>
-        <h1 id="hero-name">Bibhukrupa<br><span>Barik.</span></h1>
-        <p class="hero-title">.NET Backend Engineer · APIs · Event-driven systems</p>
-        <p class="hero-intro">I build dependable .NET software for complex enterprise workflows. Over 6+ years, I’ve worked across backend APIs, microservices, Kafka and EDI integrations, supply-chain platforms, databases, and production support. I recently joined Ginesys as an SDE-2 on the ERP Tech team.</p>
+        <h1 id="hero-name">Bibhukrupa<br><span>Barik</span></h1>
+        <p class="hero-title">Senior .NET Backend Engineer | Distributed Systems | Kafka | Enterprise Integrations</p>
+        <p class="hero-intro">I build reliable backend services and enterprise integrations using .NET, Kafka and event-driven architectures. With 6+ years of experience across logistics, supply chain and enterprise applications, I now contribute to modernizing retail ERP systems at Ginesys.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="mailto:bibhukrupabarik@gmail.com">Let’s connect <span aria-hidden="true">↗</span></a>
           <a class="button button-blue" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
@@ -241,10 +246,10 @@
           <p>I care about clear service boundaries, maintainable code, integration testing, and systematic production troubleshooting. My recent experience includes .NET 8, xUnit, Grafana, Loki, and Azure DevOps pipelines.</p>
         </div>
         <div class="about-facts" aria-label="Profile facts">
-          <div class="fact"><strong>6+</strong><span>Years of software development</span></div>
+          <div class="fact"><strong>6+ Years</strong><span>of software development</span></div>
           <div class="fact"><strong>.NET</strong><span>Backend engineering focus</span></div>
           <div class="fact"><strong>ERP</strong><span>Current domain at Ginesys</span></div>
-          <div class="fact"><strong>India</strong><span>Bhubaneswar, Odisha</span></div>
+          <div class="fact"><strong>India</strong><span>Kolkata, India</span></div>
         </div>
       </div>
     </section>
@@ -254,7 +259,7 @@
       <div class="timeline">
         <article class="experience-item">
           <div><div class="exp-date">11 Nov 2026 – Present</div><span class="current-pill">Current role</span></div>
-          <div><h3 class="exp-title">SDE-2</h3><p class="exp-company">Ginesys · ERP Tech</p><p class="exp-description">Joined Ginesys as an SDE-2 within the ERP Tech team. Ginesys develops <a href="https://www.ginesys.in/products/retail-erp" target="_blank" rel="noopener noreferrer">retail ERP software</a> for the retail value chain.</p></div>
+          <div><h3 class="exp-title">SDE-2</h3><p class="exp-company">Ginesys · ERP Tech</p><ul class="exp-list"><li>Contributing to backend modernization of enterprise retail ERP services.</li><li>Developing administrative capabilities for service monitoring, metrics and operational visibility.</li><li>Working across distributed services, APIs and integration workflows.</li></ul></div>
         </article>
         <article class="experience-item">
           <div class="exp-date">Jul 2025 – Nov 2026</div>
@@ -279,10 +284,11 @@
           <p><strong>Business:</strong> Processes shipment milestone events and produces partner-specific EDI notifications.</p>
           <p><strong>Contribution:</strong> Built .NET 8 event-driven processing and reusable mapping logic, developed an ASN transformation, wrote xUnit integration tests with Azurite, and supported production root-cause analysis using Grafana and Loki.</p>
           <p><strong>Challenge → approach:</strong> Partner-specific message rules → isolated mapping strategies and regression-tested scenarios.</p>
-          <div class="workflow" role="img" aria-label="Conceptual EDI workflow: shipment event, service processing, partner EDI output">
-            <div class="flow-step"><b>Shipment event</b><span>Source milestone</span></div><div class="flow-arrow" aria-hidden="true">→</div>
-            <div class="flow-step"><b>Service processing</b><span>.NET event-driven logic</span></div><div class="flow-arrow" aria-hidden="true">→</div>
-            <div class="flow-step"><b>EDI output</b><span>Partner notification</span></div>
+          <div class="workflow" role="img" aria-label="Illustrative EDI workflow: shipment events, .NET event processing, Kafka and mapping with ASN transformation, partner-specific EDI output">
+            <div class="flow-step"><b>Shipment Events</b><span>Source milestones</span></div><div class="flow-arrow" aria-hidden="true">→</div>
+            <div class="flow-step"><b>.NET Event Processing</b><span>Event-driven services</span></div><div class="flow-arrow" aria-hidden="true">→</div>
+            <div class="flow-step"><b>Kafka / Mapping</b><span>ASN Transformation</span></div><div class="flow-arrow" aria-hidden="true">→</div>
+            <div class="flow-step"><b>Partner-specific EDI</b><span>Output</span></div>
           </div><p class="workflow-caption">Illustrative workflow only; production architecture and customer details are excluded.</p>
           <div class="tags"><span class="tag">.NET 8</span><span class="tag">Microservices</span><span class="tag">Kafka</span><span class="tag">EDI</span><span class="tag">xUnit</span><span class="tag">Grafana · Loki</span></div>
         </article>
@@ -318,20 +324,15 @@
     </section>
 
     <section class="section" id="skills" aria-labelledby="skills-title">
-      <div class="section-heading"><div><p class="kicker">Technical toolkit</p><h2 id="skills-title">Skills and technologies</h2></div><p class="section-note">Only technologies documented in your résumé are included; learning-only tools are not presented as professional experience.</p></div>
+      <div class="section-heading"><div><p class="kicker">Technical toolkit</p><h2 id="skills-title">Skills and technologies</h2></div><p class="section-note">Tools I use day to day, grouped by area.</p></div>
       <div class="skills-layout">
-        <article class="skill-group"><h3>Programming languages</h3><div class="tags"><span class="tag">C#</span><span class="tag">JavaScript</span></div></article>
-        <article class="skill-group"><h3>.NET technologies</h3><div class="tags"><span class="tag">.NET 8</span><span class="tag">ASP.NET Core</span><span class="tag">ASP.NET MVC</span><span class="tag">Web API</span><span class="tag">LINQ</span></div></article>
-        <article class="skill-group"><h3>Backend development</h3><div class="tags"><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">Dependency Injection</span></div></article>
-        <article class="skill-group"><h3>Database and ORM</h3><div class="tags"><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span><span class="tag">Entity Framework</span><span class="tag">ADO.NET</span></div></article>
-        <article class="skill-group"><h3>Messaging and integration</h3><div class="tags"><span class="tag">Kafka</span><span class="tag">EDI</span><span class="tag">Event-driven systems</span></div></article>
-        <article class="skill-group"><h3>Architecture and design</h3><div class="tags"><span class="tag">Strategy Pattern</span><span class="tag">SOLID</span><span class="tag">Dependency Injection</span></div></article>
-        <article class="skill-group"><h3>Authentication and security</h3><div class="tags"><span class="tag">JWT Authentication</span></div></article>
-        <article class="skill-group"><h3>Testing</h3><div class="tags"><span class="tag">xUnit</span><span class="tag">Integration Testing</span><span class="tag">Azurite</span></div></article>
-        <article class="skill-group"><h3>Monitoring and troubleshooting</h3><div class="tags"><span class="tag">Grafana</span><span class="tag">Loki</span><span class="tag">Incident RCA</span></div></article>
-        <article class="skill-group"><h3>DevOps and CI/CD</h3><div class="tags"><span class="tag">Azure DevOps Pipelines</span><span class="tag">CI/CD</span></div></article>
-        <article class="skill-group"><h3>Frontend technologies</h3><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Bootstrap</span><span class="tag">jQuery</span></div></article>
-        <article class="skill-group"><h3>Development tools and ways of working</h3><div class="tags"><span class="tag">Git</span><span class="tag">JIRA</span><span class="tag">ServiceNow</span><span class="tag">GitHub Copilot</span><span class="tag">Agile / Scrum</span><span class="tag">Swagger / OpenAPI</span></div></article>
+        <article class="skill-group"><h3>Backend</h3><div class="tags"><span class="tag">C#</span><span class="tag">.NET 8</span><span class="tag">ASP.NET Core</span><span class="tag">ASP.NET MVC</span><span class="tag">Web API</span></div></article>
+        <article class="skill-group"><h3>Architecture &amp; Design</h3><div class="tags"><span class="tag">Microservices</span><span class="tag">SOLID</span><span class="tag">Dependency Injection</span><span class="tag">Design Patterns</span></div></article>
+        <article class="skill-group"><h3>Messaging &amp; Integration</h3><div class="tags"><span class="tag">Kafka</span><span class="tag">EDI</span><span class="tag">Event-driven Systems</span></div></article>
+        <article class="skill-group"><h3>Database</h3><div class="tags"><span class="tag">SQL Server</span><span class="tag">PostgreSQL</span><span class="tag">Entity Framework</span><span class="tag">ADO.NET</span></div></article>
+        <article class="skill-group"><h3>Testing &amp; Monitoring</h3><div class="tags"><span class="tag">xUnit</span><span class="tag">Integration Testing</span><span class="tag">Grafana</span><span class="tag">Loki</span></div></article>
+        <article class="skill-group"><h3>Cloud &amp; DevOps</h3><div class="tags"><span class="tag">Azure</span><span class="tag">Azure DevOps Pipelines</span><span class="tag">CI/CD</span></div></article>
+        <article class="skill-group"><h3>Tools &amp; Collaboration</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub Copilot</span><span class="tag tag-secondary">Jira</span><span class="tag tag-secondary">ServiceNow</span><span class="tag">Swagger / OpenAPI</span></div></article>
       </div>
     </section>
 
@@ -354,7 +355,7 @@
         <a class="contact-link" href="https://github.com/Bibhukrupa" target="_blank" rel="noopener noreferrer"><svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .1.83 2.12 3.3 1.5.1-.74.39-1.25.7-1.54-2.48-.28-5.1-1.25-5.1-5.55 0-1.23.44-2.24 1.16-3.03-.11-.28-.5-1.44.11-3 0 0 .95-.3 3.1 1.16a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.56.23 2.72.12 3 .72.79 1.15 1.8 1.15 3.03 0 4.31-2.63 5.27-5.12 5.54.4.35.75 1.03.75 2.08V22c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg><span>GitHub ↗</span></a>
       </div>
     </section>
-    <footer><div class="footer-inner"><span>© 2026 Bibhukrupa Barik · Bhubaneswar, India</span><div class="footer-links"><a href="resume.pdf" download>Download résumé</a><a href="#top">Back to top ↑</a></div></div></footer>
+    <footer><div class="footer-inner"><span>© 2026 Bibhukrupa Barik · Kolkata, India</span><div class="footer-links"><a href="resume.pdf" download>Download résumé</a><a href="#top">Back to top ↑</a></div></div></footer>
   </main>
 </body>
 </html>
